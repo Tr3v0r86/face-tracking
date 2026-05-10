@@ -1,0 +1,15 @@
+venv/
+extracted/
+aligned/
+suspect_review/
+landmarks.json
+alignment_grid.png
+alignment_grid.jpg
+suspect_grid.jpg
+preview.gif
+*.mp4
+*.task
+*.onnx
+__pycache__/
+*.pyc
+.DS_Store
